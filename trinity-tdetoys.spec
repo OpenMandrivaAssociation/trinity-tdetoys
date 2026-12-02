@@ -22,9 +22,9 @@
 Name:		trinity-%{tde_pkg}
 Summary:	Trinity Desktop Environment - Toys and Amusements
 Version:	14.1.6
-Release:	1
+Release:	2
 Group:		Amusements/Graphics
-URL:		http://www.trinitydesktop.org/
+URL:		https://www.trinitydesktop.org/
 
 License:	GPLv2+
 
